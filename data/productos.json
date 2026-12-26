@@ -1,0 +1,62 @@
+[
+  {
+    "id": "carnitine",
+    "nombre": "Liquid L-Carnitine Plus",
+    "precio": 35,
+    "rebaja": 0,
+    "descripcion": "Suplemento líquido con L-carnitina.",
+    "detalle": "Nutriplus. Con té verde y vitamina B6.",
+    "modoUso": "Sigue las indicaciones de la etiqueta. Si tienes dudas, consúltanos en la tienda. Si estás embarazada, lactando o tomas medicamentos, consulta antes a tu médico.",
+    "imagen": "img/Liquid.L-Carnitine.Plus.png"
+  },
+  {
+    "id": "aloe",
+    "nombre": "Aloe Glow",
+    "precio": 35,
+    "rebaja": 0,
+    "descripcion": "Bebida de aloe vera sabor mandarina.",
+    "detalle": "Nutriplus. Suplemento dietético de aloe vera.",
+    "modoUso": "Sigue las indicaciones de la etiqueta. Si tienes dudas, consúltanos en la tienda. Si estás embarazada, lactando o tomas medicamentos, consulta antes a tu médico.",
+    "imagen": "img/Aloe.Glow.jpg"
+  },
+  {
+    "id": "recharge",
+    "nombre": "Recharge",
+    "precio": 40,
+    "rebaja": 15,
+    "descripcion": "Suplemento en polvo de Nutriplus.",
+    "detalle": "Envase tipo tarro. Pregunta en la tienda por sus ingredientes.",
+    "modoUso": "Sigue las indicaciones de la etiqueta. Si tienes dudas, consúltanos en la tienda. Si estás embarazada, lactando o tomas medicamentos, consulta antes a tu médico.",
+    "imagen": "img/Recharge.jpg"
+  },
+  {
+    "id": "restore",
+    "nombre": "Restore",
+    "precio": 40,
+    "rebaja": 0,
+    "descripcion": "Suplemento en polvo de Nutriplus.",
+    "detalle": "Envase tipo tarro. Pregunta en la tienda por sus ingredientes.",
+    "modoUso": "Sigue las indicaciones de la etiqueta. Si tienes dudas, consúltanos en la tienda. Si estás embarazada, lactando o tomas medicamentos, consulta antes a tu médico.",
+    "imagen": "img/Restore.jpeg"
+  },
+  {
+    "id": "gummies",
+    "nombre": "Gummies de vinagre de manzana",
+    "precio": 30,
+    "rebaja": 10,
+    "descripcion": "Gomitas de Apple Cider Vinegar.",
+    "detalle": "Nutriplus. Sabor manzana y granada.",
+    "modoUso": "Sigue las indicaciones de la etiqueta. Si tienes dudas, consúltanos en la tienda. Si estás embarazada, lactando o tomas medicamentos, consulta antes a tu médico.",
+    "imagen": "img/Gummies.Apple.Cider.Vinegar.jpg"
+  },
+  {
+    "id": "cyclical",
+    "nombre": "Gummies Cyclical Relief",
+    "precio": 30,
+    "rebaja": 0,
+    "descripcion": "Gomitas de la línea Nutriplus.",
+    "detalle": "Pregunta en la tienda por sus ingredientes.",
+    "modoUso": "Sigue las indicaciones de la etiqueta. Si tienes dudas, consúltanos en la tienda. Si estás embarazada, lactando o tomas medicamentos, consulta antes a tu médico.",
+    "imagen": "img/Gummies.Cyclical.Relief.jpg"
+  }
+]

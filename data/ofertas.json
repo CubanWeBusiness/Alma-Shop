@@ -1,0 +1,26 @@
+[
+  {
+    "imagen": "img/oferta-1.png",
+    "descripcion": "Bebidas Nutriplus"
+  },
+  {
+    "imagen": "img/oferta-2.jpg",
+    "descripcion": "Recharge y Restore"
+  },
+  {
+    "imagen": "img/oferta-3.jpg",
+    "descripcion": "Gomitas Nutriplus"
+  },
+  {
+    "imagen": "img/oferta-4.png",
+    "descripcion": "Colección Calendula"
+  },
+  {
+    "imagen": "img/oferta-5.jpg",
+    "descripcion": "Beauty Shot Collagen"
+  },
+  {
+    "imagen": "img/oferta-6.jpg",
+    "descripcion": "Línea Dr. C. Tuna"
+  }
+]

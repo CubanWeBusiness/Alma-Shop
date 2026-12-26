@@ -1,0 +1,18 @@
+[
+  {
+    "imagen": "img/estante.jpg",
+    "descripcion": "Estantes con productos"
+  },
+  {
+    "imagen": "img/letrero.jpg",
+    "descripcion": "Letrero de Alma Shop"
+  },
+  {
+    "imagen": "img/repisas.jpg",
+    "descripcion": "Repisas de la tienda"
+  },
+  {
+    "imagen": "img/interior.jpg",
+    "descripcion": "Interior de la tienda"
+  }
+]

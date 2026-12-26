@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alma Shop | Belleza, Bienestar y mucho más</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#inicio">Alma Shop</a>
+  <nav aria-label="Principal"><a class="pill" href="#ofertas">Ofertas</a><a class="pill" href="#galeria">Nuestro Local</a><a class="pill" href="#catalogo">Productos</a><a class="pill" href="#contacto">Contacto</a></nav>
+</header>
+<main id="main">
+<section id="inicio">
+  <div><h1>Alma Shop</h1><p>Belleza, Bienestar y mucho más...</p></div>
+  <div class="sk"><img src="img/local.jpg" alt="Alma Shop, tu tienda de confianza. Refinería entre Cristina y Minerva"></div>
+</section>
+<section id="ofertas"><h2 class="rv">Ofertas y descuentos</h2><div id="sphere"></div></section>
+<section id="galeria">
+  <h2 class="rv">Nuestro local</h2>
+  <div class="gal" id="gal"></div>
+</section>
+<section id="catalogo"><h2 class="rv">Productos</h2><p id="error" role="alert"></p><div class="grid" id="grid"><div class="slot sk"></div><div class="slot sk"></div><div class="slot sk"></div></div></section>
+</main>
+<footer id="contacto">
+  <h2 class="rv">Visítanos</h2>
+  <p class="rv">Alma Shop</p>
+  <p class="rv">Refinería entre Cristina y Minerva, Cárdenas</p>
+  <p class="rv">Teléfono y WhatsApp: <span id="tel"></span></p>
+  <p class="rv"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></p>
+</footer>
+
+<div id="veil"></div>
+<aside id="drawer" aria-label="Carrito">
+  <button id="tab" class="solid" aria-label="Abrir o cerrar carrito">🛍️<b id="count">0</b></button>
+  <div id="panel">
+    <h3>Tu pedido</h3><ul id="items"></ul>
+    <h3>Total: <span id="total"></span></h3>
+    <button id="send" class="solid"><i></i><span>Solicitar envío</span></button>
+    <button id="close">Seguir comprando</button>
+  </div>
+</aside>
+<dialog id="dlg"><form method="dialog">
+  <h3 id="dname"></h3>
+  <div class="qty"><button type="button" data-s="-1">−</button><input id="q" type="number" min="1" max="99" value="1" required aria-label="Cantidad"><button type="button" data-s="1">+</button></div>
+  <button class="solid" value="ok" id="dok">Agregar a la Compra</button> <button value="no" formnovalidate>Cancelar</button>
+</form></dialog>
+
+<script src="js/config.js"></script>
+<script src="js/productos.js"></script>
+<script src="js/vuelo.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/drawer.js"></script>
+<script src="js/carrusel.js"></script>
+<script src="js/rubber-band.js"></script>
+<script src="js/efectos.js"></script>
+<script src="js/datos.js"></script>
+</body>
+</html>
